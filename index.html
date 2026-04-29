@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunnie - 프로덕트 디자이너</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #FFFFFF;
+            color: #000000;
+        }
+
+        .underline-accent {
+            position: relative;
+            text-decoration: none;
+        }
+
+        .underline-accent::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #4334A3 0%, #4334A3 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .underline-accent:hover::after {
+            opacity: 1;
+        }
+
+        .nav-link {
+            color: #000000;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #4334A3;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            opacity: 1;
+        }
+
+        .purple-dot {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background: #4334A3;
+            border-radius: 50%;
+            margin-left: 8px;
+        }
+
+        .project-list {
+            border-top: 1px solid #E5E5E5;
+            padding-top: 32px;
+        }
+
+        .project-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #E5E5E5;
+        }
+
+        .project-number {
+            color: #AAAAAA;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .project-name {
+            color: #000000;
+            font-size: 16px;
+            font-weight: 400;
+            flex: 1;
+            margin-left: 40px;
+        }
+
+        .lock-icon {
+            color: #AAAAAA;
+            font-size: 14px;
+        }
+
+        .secondary-text {
+            color: #AAAAAA;
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="max-w-6xl mx-auto px-8 py-16">
+        <!-- Header with Greeting -->
+        <div class="mb-20">
+            <p class="text-base font-normal mb-12">
+                HELLO, VISITOR #4334A3 <span class="purple-dot"></span>
+            </p>
+
+            <!-- Main Introduction -->
+            <div class="mb-16">
+                <h1 class="text-4xl font-normal leading-relaxed mb-8">
+                    I'M <span class="underline-accent">SUNNIE</span>, A PRODUCT<br>
+                    DESIGNER EXPERIMENTING WITH<br>
+                    DESIGN AND CODES.
+                </h1>
+            </div>
+
+            <!-- Current Role -->
+            <div class="mb-16">
+                <p class="text-base font-normal leading-relaxed">
+                    I'M CURRENTLY EXPLORING<br>
+                    THE DESIGN WORLD IN JAPAN,<br>
+                    CRAFTING EXPERIENCES THAT<br>
+                    BRIDGE PIXELS AND PURPOSE.
+                </p>
+            </div>
+
+            <!-- Contact Links -->
+            <div class="mb-24">
+                <p class="text-base font-normal leading-relaxed">
+                    FIND ME ON <a href="#" class="underline-accent">TWITTER</a> AND<br>
+                    <a href="#" class="underline-accent">INSTAGRAM</a>, OR <a href="#" class="underline-accent">BOOK A CHAT</a><br>
+                    WITH ME.
+                </p>
+            </div>
+
+            <!-- More About Me Link -->
+            <p class="text-base secondary-text font-normal mb-32">
+                <a href="#about" class="nav-link">MORE ABOUT ME</a>
+            </p>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+            <!-- Left Column -->
+            <div class="lg:col-span-2">
+                <div id="about" class="mb-16">
+                    <h2 class="text-2xl font-normal mb-6">ABOUT ME</h2>
+                    <p class="text-sm leading-relaxed text-gray-700">
+                        안녕하세요, 저는 일본에서 살고 있는 외노자 입니다.
+                        외노자이며 왜노자 입니다. 골든위크예요.
+                        전 이 시간을 활용해서 골든라이프를 만들어볼랍니다.
+                    </p>
+                </div>
+
+                <div class="mb-16">
+                    <h2 class="text-2xl font-normal mb-6">TECHNICAL SKILLS</h2>
+                    <div class="flex gap-6 flex-wrap">
+                        <span class="px-4 py-2 bg-gray-100 text-sm">HTML</span>
+                        <span class="px-4 py-2 bg-gray-100 text-sm">CSS</span>
+                        <span class="px-4 py-2 bg-gray-100 text-sm">JavaScript</span>
+                        <span class="px-4 py-2 bg-gray-100 text-sm">Figma</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column - Projects List -->
+            <div class="lg:col-span-1">
+                <div class="project-list">
+                    <div class="project-item">
+                        <span class="project-number">0</span>
+                        <span class="project-name">SHADERGRADIENT</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">1</span>
+                        <span class="project-name">FRAMER SLIDES</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">2</span>
+                        <span class="project-name">VIZCOM</span>
+                        <span class="lock-icon">🔒</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">3</span>
+                        <span class="project-name">HANDZPLAY</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">4</span>
+                        <span class="project-name">DELL INNOVATION LAB</span>
+                        <span class="lock-icon">🔒</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">5</span>
+                        <span class="project-name">WONDERLAND</span>
+                    </div>
+                    <div class="project-item">
+                        <span class="project-number">↓</span>
+                        <span class="project-name">LAB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Navigation -->
+    <footer class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 py-6">
+        <div class="max-w-6xl mx-auto px-8 flex gap-8">
+            <a href="#" class="text-base font-normal text-black">📍 SUNNIE / PROJECTS</a>
+            <a href="#" class="text-base font-normal secondary-text">SHARE</a>
+            <a href="#" class="text-base font-normal secondary-text">GUESTBOARD</a>
+        </div>
+    </footer>
+</body>
+</html>
